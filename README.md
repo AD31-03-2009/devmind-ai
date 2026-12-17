@@ -1,5 +1,5 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://kommodo.ai/i/n6mg6n38IDHnjxtRJTtR" />
+<img width="1200" height="475" alt="GHBanner" src="https://plain-apac-prod-public.komododecks.com/202612/17/n6mg6n38IDHnjxtRJTtR/image.png" />
 </div>
 
 # Run and deploy your AI Studio app
